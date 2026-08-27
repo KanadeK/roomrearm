@@ -5,8 +5,8 @@
 - [x] Read at least five closest GitHub READMEs and record differences.
 - [x] Confirm the exact `roomrearm` GitHub name has no search result.
 - [x] Define the v0.1 public contract, limits, claims, and success criteria.
-- [ ] RED/GREEN: input models and JSON boundary.
-- [ ] RED/GREEN: graph and state-writer validation.
+- [x] RED/GREEN: input models and JSON boundary.
+- [x] RED/GREEN: graph and state-writer validation.
 - [ ] RED/GREEN: deterministic reset scheduling.
 - [ ] RED/GREEN: declared readiness closure and blockers.
 - [ ] RED/GREEN: JSON and Markdown outputs.

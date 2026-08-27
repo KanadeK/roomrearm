@@ -18,19 +18,19 @@ the same path from a clean installed release asset and GitHub CI.
 
 ### Phase 1: contract and input boundary
 
-- [ ] Task 1: Add typed room/task models and JSON boundary parsing.
+- [x] Task 1: Add typed room/task models and JSON boundary parsing.
   - Acceptance: valid room parses; malformed shapes, unknown fields, limits, and unknown references fail with field paths and fixes.
   - Verify: focused parser tests fail first, then pass.
   - Files: `src/roomrearm/model.py`, `src/roomrearm/loader.py`, `tests/test_loader.py`.
-- [ ] Task 2: Add DAG and state-writer validation.
+- [x] Task 2: Add DAG and state-writer validation.
   - Acceptance: cycles include a concrete cycle path; multiple writers identify the state key and tasks.
   - Verify: focused validation tests fail first, then pass.
   - Files: `src/roomrearm/loader.py`, `tests/test_loader.py`.
 
 ### Checkpoint: validated contract
 
-- [ ] Parser and validation tests pass.
-- [ ] No production function executes or interpolates task text.
+- [x] Parser and validation tests pass.
+- [x] No production function executes or interpolates task text.
 
 ### Phase 2: planning vertical slice
 

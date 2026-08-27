@@ -1,0 +1,17 @@
+.venv/
+.uv-cache/
+dist/
+build/
+release-assets/
+htmlcov/
+.coverage
+*.egg-info/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+*.pem
+*.key
