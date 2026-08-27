@@ -15,8 +15,8 @@
 - [x] Add README, changelog, license, release notes, and contributor guidance.
 - [x] Add packaging, lockfile, single gate, CI, and Release workflow.
 - [x] Run the complete local gate and review the final diff.
-- [ ] Materialize the independent repository at `D:\我的\GitHub\roomrearm`.
-- [ ] Commit with correct author; verify clean worktree and contributor list.
+- [x] Materialize the independent repository at `D:\我的\GitHub\roomrearm`.
+- [x] Commit with correct author; verify clean worktree and contributor list.
 - [ ] Create and push public GitHub repository and annotated `v0.1.0`.
 - [ ] Verify remote CI and formal Release with all assets.
 - [ ] Download remote asset, install cleanly, and run a real example.
