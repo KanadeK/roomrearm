@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import json
 import re
+from pathlib import Path
 from typing import cast
 
 from roomrearm.model import Room, Task
@@ -26,6 +28,7 @@ _TASK_FIELDS = {
     "resources",
     "sets",
 }
+_MAX_INPUT_BYTES = 1_048_576
 
 
 class ContractError(ValueError):
@@ -35,6 +38,38 @@ class ContractError(ValueError):
         self.message = message
         self.fix = fix
         super().__init__(f"{message}\nfix: {fix}")
+
+
+def load_room(path: Path) -> Room:
+    """Load and validate one untrusted UTF-8 JSON room file."""
+
+    try:
+        raw = path.read_bytes()
+    except OSError as error:
+        raise ContractError(
+            f"could not read room file {str(path)!r}: {error}",
+            "choose a readable JSON file and run the command again",
+        ) from error
+    if len(raw) > _MAX_INPUT_BYTES:
+        raise ContractError(
+            f"room file is larger than {_MAX_INPUT_BYTES} bytes",
+            "remove unrelated data or split the room into a supported contract",
+        )
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError as error:
+        raise ContractError(
+            f"room file is not valid UTF-8 at byte {error.start}",
+            "save the JSON file as UTF-8 and run the command again",
+        ) from error
+    try:
+        value: object = json.loads(text)
+    except json.JSONDecodeError as error:
+        raise ContractError(
+            f"invalid JSON at line {error.lineno} column {error.colno}: {error.msg}",
+            "correct the JSON syntax and run the command again",
+        ) from error
+    return parse_room(value)
 
 
 def _object(value: object, path: str) -> dict[str, object]:
@@ -68,6 +103,11 @@ def _text(value: object, path: str, *, maximum: int) -> str:
         raise ContractError(
             f"{path} must be a non-empty string of at most {maximum} characters",
             "provide a short human-readable string",
+        )
+    if "\n" in value or "\r" in value:
+        raise ContractError(
+            f"{path} must be a single-line string",
+            "replace line breaks with spaces",
         )
     return value
 

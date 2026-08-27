@@ -9,8 +9,8 @@
 - [x] RED/GREEN: graph and state-writer validation.
 - [x] RED/GREEN: deterministic reset scheduling.
 - [x] RED/GREEN: declared readiness closure and blockers.
-- [ ] RED/GREEN: JSON and Markdown outputs.
-- [ ] RED/GREEN: CLI, demo, and exit codes.
+- [x] RED/GREEN: JSON and Markdown outputs.
+- [x] RED/GREEN: CLI, demo, and exit codes.
 - [ ] Add success, blocked, and invalid examples.
 - [ ] Add README, changelog, license, release notes, and contributor guidance.
 - [ ] Add packaging, lockfile, single gate, CI, and Release workflow.

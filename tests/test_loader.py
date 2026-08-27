@@ -173,3 +173,18 @@ def test_multiple_tasks_cannot_claim_the_same_state_key() -> None:
         raised.value
     )
     assert "fix: keep exactly one task responsible for that final state" in str(raised.value)
+
+
+def test_display_text_must_be_single_line_for_stable_artifacts() -> None:
+    document = valid_document()
+    tasks = deepcopy(document["tasks"])
+    assert isinstance(tasks, list)
+    assert isinstance(tasks[0], dict)
+    tasks[0]["title"] = "Reset the safe\nthen lock it"
+    document["tasks"] = tasks
+
+    with pytest.raises(ContractError) as raised:
+        parse_room(document)
+
+    assert "root.tasks[0].title must be a single-line string" in str(raised.value)
+    assert "fix: replace line breaks with spaces" in str(raised.value)

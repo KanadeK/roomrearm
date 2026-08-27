@@ -50,11 +50,11 @@ the same path from a clean installed release asset and GitHub CI.
 
 ### Phase 3: user-facing slice
 
-- [ ] Task 5: Add stable JSON/Markdown rendering.
+- [x] Task 5: Add stable JSON/Markdown rendering.
   - Acceptance: both artifacts contain timeline, per-resetter work, and readiness evidence.
   - Verify: renderer tests assert semantic fields and deterministic complete output.
   - Files: `src/roomrearm/render.py`, `tests/test_render.py`.
-- [ ] Task 6: Add `validate`, `plan`, `demo`, version, and exit semantics.
+- [x] Task 6: Add `validate`, `plan`, `demo`, version, and exit semantics.
   - Acceptance: success exits 0, valid blocker exits 1 with artifacts, invalid input exits 2 without traceback.
   - Verify: subprocess integration tests use the real module entry point.
   - Files: `src/roomrearm/cli.py`, `src/roomrearm/__main__.py`, `src/roomrearm/demo.py`, `tests/test_cli.py`.
@@ -62,7 +62,7 @@ the same path from a clean installed release asset and GitHub CI.
 ### Checkpoint: end-to-end source run
 
 - [ ] Repository fixtures run from the source entry point.
-- [ ] Error messages include both cause and repair action.
+- [x] Error messages include both cause and repair action.
 
 ### Phase 4: release closure
 
