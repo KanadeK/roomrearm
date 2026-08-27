@@ -78,7 +78,7 @@ the same path from a clean installed release asset and GitHub CI.
 ### Checkpoint: local release ready
 
 - [x] Working tree is clean and author is `KanadeK <121669563+KanadeK@users.noreply.github.com>`.
-- [ ] Annotated `v0.1.0` points to the exact gated commit.
+- [x] Annotated `v0.1.0` points to the exact gated commit.
 
 ### Phase 5: remote proof
 
