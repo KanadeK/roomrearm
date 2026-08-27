@@ -188,3 +188,18 @@ def test_display_text_must_be_single_line_for_stable_artifacts() -> None:
 
     assert "root.tasks[0].title must be a single-line string" in str(raised.value)
     assert "fix: replace line breaks with spaces" in str(raised.value)
+
+
+def test_display_text_rejects_terminal_control_characters() -> None:
+    document = valid_document()
+    tasks = deepcopy(document["tasks"])
+    assert isinstance(tasks, list)
+    assert isinstance(tasks[0], dict)
+    tasks[0]["title"] = "Reset the safe\u001b[2J"
+    document["tasks"] = tasks
+
+    with pytest.raises(ContractError) as raised:
+        parse_room(document)
+
+    assert "root.tasks[0].title must not contain control characters" in str(raised.value)
+    assert "fix: replace tabs and terminal control characters with plain text" in str(raised.value)

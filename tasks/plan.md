@@ -72,7 +72,7 @@ the same path from a clean installed release asset and GitHub CI.
 - [x] Task 8: Add the single `scripts/check.py`, release-asset builder, lockfile, CI, and tag workflow.
   - Acceptance: format, lint, strict types, tests/coverage, examples, build, clean install, installed entry point, and assets pass locally and in CI.
   - Verify: `uv run --no-sync python scripts/check.py` prints `RoomRearm release gate: PASS`.
-- [ ] Task 9: Review final diff, simplify only project-owned complexity, commit, and rerun the gate.
+- [x] Task 9: Review final diff, simplify only project-owned complexity, commit, and rerun the gate.
   - Acceptance: no skipped tests, secrets, unrelated files, debug output, or stale task/spec claims.
 
 ### Checkpoint: local release ready

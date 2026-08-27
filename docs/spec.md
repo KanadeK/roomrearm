@@ -62,7 +62,8 @@ Each task contains:
 
 Unknown fields are rejected so a misspelled contract field fails quickly. IDs are lowercase
 ASCII slugs (`a-z`, digits, `.`, `_`, `-`) of at most 64 characters. Display strings are
-non-empty and bounded to keep generated artifacts readable.
+non-empty, single-line, control-character-free, and bounded to keep terminal and generated
+artifacts readable.
 
 ### Output contract
 

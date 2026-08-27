@@ -109,6 +109,11 @@ def _text(value: object, path: str, *, maximum: int) -> str:
             f"{path} must be a single-line string",
             "replace line breaks with spaces",
         )
+    if any(ord(character) < 32 or ord(character) == 127 for character in value):
+        raise ContractError(
+            f"{path} must not contain control characters",
+            "replace tabs and terminal control characters with plain text",
+        )
     return value
 
 
