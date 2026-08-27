@@ -1,0 +1,25 @@
+# RoomRearm v0.1.0 checklist
+
+- [x] Inventory local projects and prior memory.
+- [x] Compare at least three cross-domain candidates.
+- [x] Read at least five closest GitHub READMEs and record differences.
+- [x] Confirm the exact `roomrearm` GitHub name has no search result.
+- [x] Define the v0.1 public contract, limits, claims, and success criteria.
+- [ ] RED/GREEN: input models and JSON boundary.
+- [ ] RED/GREEN: graph and state-writer validation.
+- [ ] RED/GREEN: deterministic reset scheduling.
+- [ ] RED/GREEN: declared readiness closure and blockers.
+- [ ] RED/GREEN: JSON and Markdown outputs.
+- [ ] RED/GREEN: CLI, demo, and exit codes.
+- [ ] Add success, blocked, and invalid examples.
+- [ ] Add README, changelog, license, release notes, and contributor guidance.
+- [ ] Add packaging, lockfile, single gate, CI, and Release workflow.
+- [ ] Run the complete local gate and review the final diff.
+- [ ] Materialize the independent repository at `D:\我的\GitHub\roomrearm`.
+- [ ] Commit with correct author; verify clean worktree and contributor list.
+- [ ] Create and push public GitHub repository and annotated `v0.1.0`.
+- [ ] Verify remote CI and formal Release with all assets.
+- [ ] Download remote asset, install cleanly, and run a real example.
+- [ ] Verify anonymous repository and Release access.
+- [ ] Send Gmail evidence to `me`.
+- [ ] Mark the goal complete only after every item above has evidence.
