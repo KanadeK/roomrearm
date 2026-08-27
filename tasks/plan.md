@@ -61,15 +61,15 @@ the same path from a clean installed release asset and GitHub CI.
 
 ### Checkpoint: end-to-end source run
 
-- [ ] Repository fixtures run from the source entry point.
+- [x] Repository fixtures run from the source entry point.
 - [x] Error messages include both cause and repair action.
 
 ### Phase 4: release closure
 
-- [ ] Task 7: Add examples, README, changelog, license, packaging, and release notes.
+- [x] Task 7: Add examples, README, changelog, license, packaging, and release notes.
   - Acceptance: documentation contains every user-required section and commands are executable.
   - Verify: release gate exercises README quick start and all example classes.
-- [ ] Task 8: Add the single `scripts/check.py`, release-asset builder, lockfile, CI, and tag workflow.
+- [x] Task 8: Add the single `scripts/check.py`, release-asset builder, lockfile, CI, and tag workflow.
   - Acceptance: format, lint, strict types, tests/coverage, examples, build, clean install, installed entry point, and assets pass locally and in CI.
   - Verify: `uv run --no-sync python scripts/check.py` prints `RoomRearm release gate: PASS`.
 - [ ] Task 9: Review final diff, simplify only project-owned complexity, commit, and rerun the gate.

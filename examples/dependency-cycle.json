@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "room": "Broken Clockwork Study",
+  "resetters": 1,
+  "resources": ["zone-study"],
+  "initial_state": {
+    "desk_safe": "open",
+    "brass_key": "with players"
+  },
+  "ready_state": {
+    "desk_safe": "locked",
+    "brass_key": "hidden"
+  },
+  "tasks": [
+    {
+      "id": "lock-desk-safe",
+      "title": "Reset and lock the desk safe",
+      "location": "Study desk",
+      "duration_minutes": 2,
+      "after": ["hide-brass-key"],
+      "resources": ["zone-study"],
+      "sets": {"desk_safe": "locked"}
+    },
+    {
+      "id": "hide-brass-key",
+      "title": "Hide the brass key inside the desk safe",
+      "location": "Study desk",
+      "duration_minutes": 1,
+      "after": ["lock-desk-safe"],
+      "resources": ["zone-study"],
+      "sets": {"brass_key": "hidden"}
+    }
+  ]
+}

@@ -11,9 +11,9 @@
 - [x] RED/GREEN: declared readiness closure and blockers.
 - [x] RED/GREEN: JSON and Markdown outputs.
 - [x] RED/GREEN: CLI, demo, and exit codes.
-- [ ] Add success, blocked, and invalid examples.
-- [ ] Add README, changelog, license, release notes, and contributor guidance.
-- [ ] Add packaging, lockfile, single gate, CI, and Release workflow.
+- [x] Add success, blocked, and invalid examples.
+- [x] Add README, changelog, license, release notes, and contributor guidance.
+- [x] Add packaging, lockfile, single gate, CI, and Release workflow.
 - [ ] Run the complete local gate and review the final diff.
 - [ ] Materialize the independent repository at `D:\我的\GitHub\roomrearm`.
 - [ ] Commit with correct author; verify clean worktree and contributor list.
