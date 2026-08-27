@@ -34,19 +34,19 @@ the same path from a clean installed release asset and GitHub CI.
 
 ### Phase 2: planning vertical slice
 
-- [ ] Task 3: Schedule dependencies, resetters, and exclusive resources deterministically.
+- [x] Task 3: Schedule dependencies, resetters, and exclusive resources deterministically.
   - Acceptance: dependency finish times and resource non-overlap hold; repeated compilation is identical.
   - Verify: focused planner tests fail first, then pass.
   - Files: `src/roomrearm/planner.py`, `tests/test_planner.py`.
-- [ ] Task 4: Compute declared final state and ready/blocker diagnostics.
+- [x] Task 4: Compute declared final state and ready/blocker diagnostics.
   - Acceptance: ready and unresolved-state cases have stable machine-readable results and actionable fixes.
   - Verify: focused planner tests fail first, then pass.
   - Files: `src/roomrearm/model.py`, `src/roomrearm/planner.py`, `tests/test_planner.py`.
 
 ### Checkpoint: core algorithm
 
-- [ ] Full unit suite passes.
-- [ ] Ready, blocked, and cyclic in-memory cases behave as specified.
+- [x] Full unit suite passes.
+- [x] Ready, blocked, and cyclic in-memory cases behave as specified.
 
 ### Phase 3: user-facing slice
 

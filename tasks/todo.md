@@ -7,8 +7,8 @@
 - [x] Define the v0.1 public contract, limits, claims, and success criteria.
 - [x] RED/GREEN: input models and JSON boundary.
 - [x] RED/GREEN: graph and state-writer validation.
-- [ ] RED/GREEN: deterministic reset scheduling.
-- [ ] RED/GREEN: declared readiness closure and blockers.
+- [x] RED/GREEN: deterministic reset scheduling.
+- [x] RED/GREEN: declared readiness closure and blockers.
 - [ ] RED/GREEN: JSON and Markdown outputs.
 - [ ] RED/GREEN: CLI, demo, and exit codes.
 - [ ] Add success, blocked, and invalid examples.
