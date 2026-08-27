@@ -10,6 +10,7 @@ __pycache__/
 *.py[cod]
 .mypy_cache/
 .pytest_cache/
+.test-tmp/
 .ruff_cache/
 .env
 .env.*

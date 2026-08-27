@@ -159,6 +159,8 @@ def main() -> int:
             "run",
             "--no-sync",
             "pytest",
+            "--basetemp",
+            str(ROOT / ".test-tmp"),
             "--cov=roomrearm",
             "--cov-branch",
             "--cov-report=term-missing",
